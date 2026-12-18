@@ -12,5 +12,8 @@ Practise the collaborative Git workflow: issue, branch, commit, pull request, me
 3. Created branch `lab-readme`, edited the README and committed.
 4. Opened a pull request into `main`, reviewed it and merged.
 
+## Sample site
+The repository includes a small website: `index.html` (structure), `style.css` (styling) and `script.js` (button click behaviour). Open `index.html` in a browser to view it.
+
 ## Author
 Abdulrahman00411
